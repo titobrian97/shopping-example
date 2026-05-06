@@ -1,0 +1,28 @@
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: 24px;
+  font-weight: 700;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.filters>div {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+}
+
+select {
+  padding: 5px;
+  border-radius: 5px;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+#range {
+  cursor: grab;
+}
